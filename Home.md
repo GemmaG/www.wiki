@@ -31,6 +31,7 @@ Static content from previous OCL site
    - algebraic effect handlers
  * OPAM
    - 1.3 release
+   - Packages
  * SibylFS
  * TLS
  * Tooling
