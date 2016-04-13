@@ -7,6 +7,8 @@ Things to include
 Static content from previous OCL site
 
 * People
+* Activity
+* News
 * Projects
  * AFL
  * CISO
@@ -16,12 +18,18 @@ Static content from previous OCL site
  * Databox
  * flambda
  * jOPAM and web framework
+ * Merlin
  * Metaprogramming
  * Mirage
  * Multicore
  * OPAM
  * SibylFS
  * TLS
+* Partners
+ * Facebook
+ * Docker
+ * INRIA
+ * Jane Street
 * Papers
 * Events
 * Outreach
