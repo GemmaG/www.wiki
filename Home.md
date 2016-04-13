@@ -15,10 +15,13 @@ Static content from previous OCL site
 * Projects
  * AFL
  * CISO
- * Codoc
- * Ctypes
+ * Codoc 
  * Compiler
+   - ctypes
+   - cmeleon
    - flambda
+   - generic programming
+   - modular implicits
  * Databox
  * jOPAM and web framework
    - lopam
