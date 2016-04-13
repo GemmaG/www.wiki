@@ -7,6 +7,7 @@ Things to include
 Static content from previous OCL site
 
 * People
+ * Blogs
 * Activity
 * News
 * Projects
