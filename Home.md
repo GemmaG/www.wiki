@@ -40,6 +40,12 @@ Static content from previous OCL site
  * Jane Street
 * Papers
 * Events
+ * Compiler Hacking
+ * Metaprogramming summer school
+ * MirageOS Hackathon
+ * OpenBSD Hackathon
 * Outreach
+ * Outreachy
+ * Pioneer Projects
 * Visitors
 * Collaboration
