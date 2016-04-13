@@ -17,15 +17,15 @@ Static content from previous OCL site
  * CISO
  * Codoc 
  * Compiler
-   - ctypes
-   - cmeleon
-   - flambda
-   - generic programming
-   - modular implicits
+   - ctypes  
+   - cmeleon  
+   - flambda  
+   - generic programming  
+   - modular implicits  
  * Databox
  * jOPAM and web framework
-   - lopam
-   - AWS
+   - lopam  
+   - AWS  
  * Merlin
    - merlin-extend
  * Metaprogramming
