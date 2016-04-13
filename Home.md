@@ -18,14 +18,19 @@ Static content from previous OCL site
  * Codoc
  * Ctypes
  * Compiler
+  * flambda
  * Databox
- * flambda
  * jOPAM and web framework
+  * lopam
+  * AWS
  * Merlin
+  * merlin-extend
  * Metaprogramming
  * Mirage
  * Multicore
+  * algebraic effect handlers
  * OPAM
+  * 1.3 release
  * SibylFS
  * TLS
 * Partners
