@@ -9,6 +9,8 @@ Static content from previous OCL site
 * People
  * Blogs
 * Activity
+ * Conferences
+ * Talks/Presentations
 * News
 * Projects
  * AFL
